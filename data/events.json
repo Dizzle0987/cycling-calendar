@@ -92,7 +92,7 @@
     "Volta Ciclista a Catalunya",
     "Vuelta a Burgos"
   ],
-  "event_count": 267,
+  "event_count": 268,
   "events": [
     {
       "all_day": true,
@@ -9591,6 +9591,30 @@
     },
     {
       "all_day": true,
+      "broadcast_it": "Da confermare",
+      "category": "UCI ProSeries",
+      "circuit": "UCI ProSeries",
+      "country": "GBR",
+      "discipline": "ROA",
+      "end_date": "2027-09-05",
+      "location": "Manchester",
+      "notes": "Orari e dettagli del percorso non ancora confermati dalla fonte primaria.",
+      "official_name": null,
+      "official_url": "https://www.uci.org/competition-details/2027/ROA/81727",
+      "race_key": "lloyds-tour-of-britain-men",
+      "race_name": "Lloyds Tour of Britain Men",
+      "source": "UCI",
+      "source_id": "81727",
+      "source_url": "https://www.uci.org/competition-details/2027/ROA/81727",
+      "specialty": null,
+      "stage_number": null,
+      "start": "2027-09-01",
+      "title": "Lloyds Tour of Britain Men",
+      "uci_class": "2.Pro",
+      "uid": "0bc88c722ed89fa9da96516a@cycling-calendar"
+    },
+    {
+      "all_day": true,
       "broadcast_it": "RAI ed Eurosport / HBO Max / discovery+: programmazione da verificare",
       "broadcast_source_url": "https://www.uci.org/pressrelease/where-to-watch-the-uci-mountain-bike-world-championships/5bA7imAQLM7sIBv2MIQRxN",
       "category": "Campionati mondiali UCI MTB",
@@ -10175,7 +10199,7 @@
       "uid": "308f1e0163f191d053902527@cycling-calendar"
     }
   ],
-  "generated_at": "2026-11-19T20:36:28Z",
+  "generated_at": "2026-12-10T03:00:36Z",
   "source_errors": [
     "Giro d'Italia: nessuna tappa riconosciuta"
   ],
