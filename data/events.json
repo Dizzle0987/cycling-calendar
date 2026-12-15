@@ -9182,7 +9182,7 @@
       "end_date": "2027-08-08",
       "location": "Gothenburg",
       "notes": "Gara maschile Elite. Giorno e orario specifici non ancora confermati: è mostrato l'intervallo ufficiale della manifestazione.",
-      "official_name": "UEC Mountain Bike European Championships - XCO/XCC/XCR",
+      "official_name": "UEC Mountain Bike European Continental Championships - XCO/XCC/XCR",
       "official_url": "https://www.uci.org/competition-details/2027/MTB/80671",
       "race_key": "uec-mtb-european-championships-gothenburg-xcc",
       "race_name": "UEC Mountain Bike European Championships — XCC",
@@ -9206,7 +9206,7 @@
       "end_date": "2027-08-08",
       "location": "Gothenburg",
       "notes": "Gara maschile Elite. Giorno e orario specifici non ancora confermati: è mostrato l'intervallo ufficiale della manifestazione.",
-      "official_name": "UEC Mountain Bike European Championships - XCO/XCC/XCR",
+      "official_name": "UEC Mountain Bike European Continental Championships - XCO/XCC/XCR",
       "official_url": "https://www.uci.org/competition-details/2027/MTB/80671",
       "race_key": "uec-mtb-european-championships-gothenburg-xco",
       "race_name": "UEC Mountain Bike European Championships — XCO",
@@ -10199,7 +10199,7 @@
       "uid": "308f1e0163f191d053902527@cycling-calendar"
     }
   ],
-  "generated_at": "2026-12-10T03:00:36Z",
+  "generated_at": "2026-12-15T13:56:18Z",
   "source_errors": [
     "Giro d'Italia: nessuna tappa riconosciuta"
   ],
